@@ -1,0 +1,113 @@
+body {
+    background:#0f0f0f;
+    color:white;
+    font-family:sans-serif;
+    margin:0;
+}
+
+/* HEADER */
+header {
+    display:flex;
+    justify-content:space-between;
+    padding:20px 50px;
+}
+
+.logo { height:40px; }
+
+/* BANNER */
+.banner img {
+    width:100%;
+    height:350px;
+    object-fit:cover;
+}
+
+/* PRODUCTS */
+.products {
+    display:flex;
+    gap:30px;
+    justify-content:center;
+    padding:40px;
+    flex-wrap:wrap;
+}
+
+/* CARD */
+.card {
+    background:#1a1a1a;
+    padding:20px;
+    border-radius:12px;
+    width:230px;
+    text-align:center;
+    transition: all 0.3s ease;
+    box-shadow:0 5px 20px rgba(0,0,0,0.5);
+}
+
+.card:hover {
+    transform: translateY(-12px) scale(1.02);
+    box-shadow:0 15px 40px rgba(0,0,0,0.8);
+}
+
+/* IMAGE */
+.card img {
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.card:hover img {
+    transform:scale(1.05);
+}
+
+/* TEXT */
+.desc {
+    color:#aaa;
+    font-size:13px;
+    margin-top:8px;
+}
+
+/* CART CONTROL */
+.cart-control {
+    margin-top:10px;
+}
+
+.cart-control a {
+    background:white;
+    color:black;
+    padding:5px 10px;
+    margin:5px;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+/* DETAIL */
+.detail {
+    display:flex;
+    gap:50px;
+    padding:50px;
+}
+
+.detail img {
+    width:400px;
+    border-radius:12px;
+}
+
+/* CART */
+.cart-item {
+    display:flex;
+    gap:20px;
+    padding:20px;
+}
+
+.cart-item img {
+    width:100px;
+}
+
+/* WHATSAPP BUTTON */
+.wa-btn {
+    background:#25D366;
+    padding:12px 25px;
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+}

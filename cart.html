@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cart</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<header>
+    <img src="{{ url_for('static', filename='logo.png') }}" class="logo">
+    <nav>
+        <a href="/">Home</a>
+    </nav>
+</header>
+
+<h2 style="text-align:center;">Your Cart</h2>
+
+{% for item in cart_items %}
+<div class="cart-item">
+    <img src="{{ item.product.image }}">
+    <div>
+        <h3>{{ item.product.name }}</h3>
+        <p>Qty: {{ item.qty }}</p>
+        <p>Rp {{ item.subtotal }}</p>
+    </div>
+</div>
+{% endfor %}
+
+<h2 style="text-align:center;">Total: Rp {{ total }}</h2>
+
+<div style="text-align:center;">
+    <a href="/checkout" class="wa-btn">Checkout via WhatsApp</a>
+</div>
+
+</body>
+</html>

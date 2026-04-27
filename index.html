@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MENS Store</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<header>
+    <img src="{{ url_for('static', filename='logo.png') }}" class="logo">
+    <nav>
+        <a href="/">Home</a>
+        <a href="/cart">Cart</a>
+    </nav>
+</header>
+
+<section class="banner">
+    <img src="{{ url_for('static', filename='banner.jpg') }}">
+</section>
+
+<section class="products">
+{% for item in products %}
+<div class="card">
+    <a href="/product/{{ item.id }}">
+        <img src="{{ item.image }}">
+    </a>
+
+    <h3>{{ item.name }}</h3>
+    <p>Rp {{ item.price }}</p>
+    <p class="desc">{{ item.desc }}</p>
+
+    <div class="cart-control">
+        <a href="/remove/{{ item.id }}">−</a>
+        <span>{{ cart.get(item.id|string, 0) }}</span>
+        <a href="/add/{{ item.id }}">+</a>
+    </div>
+</div>
+{% endfor %}
+</section>
+
+</body>
+</html>
